@@ -8,6 +8,13 @@ _Actualizado: Nov 22, 2019_
 * Ocultar marcador
   - Presionar botón **[ Cerrar pantalla ]**
 
+## Funciones para logo
+* Subir nuevo logo
+ - Presionar botón _subir archivo_
+ - Seleccionar equipo
+ - Presionar botón **[ Buscar imagen]**
+ - Seleccionar imagen
+
 ## Funciones de marcador
 
 * Modificar datos de equipo _HOME_
