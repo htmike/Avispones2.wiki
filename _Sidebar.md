@@ -1,0 +1,1 @@
+[Manual de uso](https://github.com/htmike/Avispones2/wiki/Manual-de-usuario)
